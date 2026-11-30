@@ -4,7 +4,7 @@
     "description": "Lancez la conversation sur le produit, la plateforme ou le flux de travail que vous voulez construire. Ouvert aux missions en freelance et aux postes d’ingénieur produit."
   },
   "eyebrow": "(—) Contact",
-  "title": "Apportez-moi un <em>problème</em> à résoudre.",
+  "title": "Dites-moi ce que vous <em>construisez</em>.",
   "intro": "Envoyez-moi quelques lignes sur le produit, la plateforme ou le flux de travail que vous voulez construire ou corriger. Mission en freelance ou poste à temps plein : quelques lignes de contexte suffisent pour commencer.",
   "introBooking": "Réservez un appel de 20 minutes, ou envoyez quelques lignes sur le produit, la plateforme ou le flux de travail que vous voulez construire ou corriger. Mission en freelance ou poste à temps plein, les deux me vont.",
   "availability": {
@@ -29,7 +29,7 @@
   },
   "form": {
     "eyebrow": "Commencez par le contexte",
-    "title": "Dites-moi ce qui doit voir le jour.",
+    "title": "Décrivez le projet.",
     "topicLegend": "Je vous écris au sujet de",
     "topics": {
       "freelance": "Mission en freelance",

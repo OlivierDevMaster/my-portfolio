@@ -157,7 +157,7 @@ export const accessibilityFloor: Post = {
     },
     {
       type: "p",
-      text: "In many markets, accessibility is also becoming a legal expectation, which is one more reason to set the floor early.",
+      text: "In the EU, the European Accessibility Act has applied since June 2025 to many consumer services, such as online shops and banking, which is one more reason to set the floor early.",
     },
     {
       type: "h2",

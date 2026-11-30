@@ -161,11 +161,11 @@ AppState.addEventListener("change", (state) => {
     },
     {
       type: "h2",
-      text: "Old app versions are the real constraint",
+      text: "Old app versions still in use",
     },
     {
       type: "p",
-      text: "This is the part of a shared backend I think about most. A web app changes the moment I deploy it. A mobile app changes only when the user installs the new version from the store, and many people wait weeks or never update. So for a long time my database serves two versions of the app at once: the new one and the one from last month. A migration that breaks the old version breaks those users, and I cannot roll them back for them.",
+      text: "A web app changes the moment I deploy it. A mobile app changes only when the user installs the new version from the store, and many people wait weeks or never update. So for a long time my database serves two versions of the app at once: the new one and the one from last month. A migration that breaks the old version breaks those users, and I cannot roll them back for them.",
     },
     {
       type: "p",
@@ -210,7 +210,7 @@ alter table public.orders drop column status;`,
     },
     {
       type: "p",
-      text: "The rule that ties all of this together is short. The database is the one place both apps trust. Put the rules there, change it carefully, and keep the two clients thin.",
+      text: "The database is the one place both apps trust, so put the rules there, change it carefully, and keep the two clients thin.",
     },
   ],
 };

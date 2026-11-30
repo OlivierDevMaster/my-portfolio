@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Olivier Rasolomanana — Product Engineer",
-    "description": "Olivier Rasolomanana is a product engineer who helps founders and teams turn early ideas into web and mobile products people actually use."
+    "description": "Olivier Rasolomanana is a product engineer who builds web and mobile products for founders, from MVP to launch. 20+ products live."
   },
   "hero": {
     "watermark": "developer",
@@ -20,23 +20,23 @@
   },
   "expertise": {
     "label": "(01) Expertise",
-    "title": "I build systems that turn <em>ideas</em> into production.",
-    "intro": "I work where product thinking meets engineering, helping teams take early sketches through to real software that survives real usage.",
+    "title": "What you get when you <em>hire</em> me.",
+    "intro": "I make the product decisions and write the code, so the person who scopes your product is the one who builds it.",
     "services": [
       {
         "n": "01",
-        "title": "Product Engineering",
-        "body": "Turning product intent into working software, tying every decision to user value and delivery clarity."
+        "title": "Product engineering",
+        "body": "We scope the first version together: what users can do, what waits for later, and what done means. You leave with that scope and a fixed quote."
       },
       {
         "n": "02",
-        "title": "Full-Stack Development",
-        "body": "Interface, backend, and delivery paths that move a product from prototype to real, dependable usage."
+        "title": "Full-stack development",
+        "body": "Web app, iOS and Android app, Supabase backend, Stripe payments and deployment, built by the same person."
       },
       {
         "n": "03",
-        "title": "System Design",
-        "body": "APIs, data models, and workflows shaped so teams can keep moving without long-term friction."
+        "title": "System design",
+        "body": "Gando's web and mobile apps share one Supabase backend, so a rule changes in one place. I set up data models and access rules that way from the start."
       }
     ]
   },
@@ -51,7 +51,7 @@
   },
   "numbers": {
     "label": "(—) By the numbers",
-    "title": "A quiet record of <em>shipped</em> work, measured in launches, not headcount.",
+    "title": "What I've <em>shipped</em> so far.",
     "stats": [
       {
         "n": "01",
@@ -108,7 +108,7 @@
   "contact": {
     "label": "(04) Contact",
     "labelWithWriting": "(05) Contact",
-    "title": "Bring me a <em>problem</em> worth solving.",
-    "body": "Open to freelance builds and product engineering roles, with teams that care about turning ideas into clear, usable software."
+    "title": "Have something to <em>build?</em>",
+    "body": "Open to freelance builds and full-time product engineering roles, remote."
   }
 }

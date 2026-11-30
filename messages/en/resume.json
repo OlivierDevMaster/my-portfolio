@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "Resume — Olivier Rasolomanana",
-    "description": "Experience, judgment, and technical range Olivier Rasolomanana brings to teams turning product ideas into usable software."
+    "description": "Olivier Rasolomanana's resume: five years of web and mobile work, from front-end intern at Fedhubs to building four products for founders."
   },
   "eyebrow": "(—) Resume",
-  "title": "Experience shaped by <em>delivery.</em>",
-  "intro": "A concise view of the work, judgment, and technical range I bring to teams turning product ideas into usable software.",
+  "title": "What I've <em>built</em>, and where.",
+  "intro": "Five years of web and mobile work, from front-end intern at Fedhubs to building four products for founders.",
   "downloadCv": "Download CV (PDF)",
   "getInTouch": "Get in touch",
   "experience": {
     "eyebrow": "(01) Experience",
-    "title": "Work measured in <em>shipped</em> product.",
+    "title": "<em>Experience.</em>",
     "items": [
       {
         "period": "2025 — Present",
@@ -53,7 +53,7 @@
   },
   "foundation": {
     "eyebrow": "(02) Foundation",
-    "title": "Learning that stays <em>practical.</em>",
+    "title": "Education and <em>practice.</em>",
     "educationLabel": "Education",
     "practiceLabel": "Practice",
     "education": [
@@ -62,9 +62,10 @@
       "Baccalauréat — Lycée Moderne Ampefiloha, 2020."
     ],
     "practice": [
-      "Full-Stack Web Development",
-      "Mobile Application Development",
-      "Product Engineering Practice"
+      "Row-level security reviews",
+      "Stripe webhooks",
+      "WCAG AA accessibility",
+      "Expand-and-contract migrations"
     ]
   }
 }

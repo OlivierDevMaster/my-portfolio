@@ -157,7 +157,7 @@ export const accessibilityFloor: Post = {
     },
     {
       type: "p",
-      text: "Dans de nombreux pays, l’accessibilité devient aussi une exigence légale, une raison de plus pour poser le plancher tôt.",
+      text: "Dans l’UE, l’acte européen sur l’accessibilité (European Accessibility Act) s’applique depuis juin 2025 à de nombreux services grand public, comme les boutiques en ligne et la banque : une raison de plus pour poser le plancher tôt.",
     },
     {
       type: "h2",

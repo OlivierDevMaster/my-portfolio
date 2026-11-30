@@ -14,7 +14,7 @@ export const stripeWebhooks: Post = {
     },
     {
       type: "p",
-      text: "L’objectif est simple à énoncer. Chaque événement doit modifier mon système exactement une fois, peu importe le nombre de fois où il arrive et l’ordre dans lequel il arrive. Le reste de cet article présente les vérifications que j’ajoute autour de cet objectif. Les exemples utilisent l’App Router de Next.js, avec un gestionnaire de route (route handler) dans `app/api/stripe/webhook/route.ts`. Le code est une esquisse, pas un gestionnaire terminé.",
+      text: "Chaque événement doit modifier mon système exactement une fois, peu importe le nombre de fois où il arrive et l’ordre dans lequel il arrive. Le reste de cet article présente les vérifications que j’ajoute autour de cet objectif. Les exemples utilisent l’App Router de Next.js, avec un gestionnaire de route (route handler) dans `app/api/stripe/webhook/route.ts`. Le code est une esquisse, pas un gestionnaire terminé.",
     },
     {
       type: "h2",
@@ -91,7 +91,7 @@ if (result.rows.length === 0) {
     },
     {
       type: "p",
-      text: "Il y a un piège ici. Si l’insertion réussit mais que la modification elle-même échoue, l’événement est marqué comme vu et n’est jamais appliqué. Quand la modification touche ma propre base de données, je place l’insertion et la modification dans une même transaction, pour que les deux aboutissent ou qu’aucune ne soit appliquée. Quand la modification se fait hors de ma base, j’ajoute aussi une colonne de statut et je relance moi-même celles qui ne sont pas terminées.",
+      text: "Si l’insertion réussit mais que la modification elle-même échoue, l’événement est marqué comme vu et n’est jamais appliqué. Quand la modification touche ma propre base de données, je place l’insertion et la modification dans une même transaction, pour que les deux aboutissent ou qu’aucune ne soit appliquée. Quand la modification se fait hors de ma base, j’ajoute aussi une colonne de statut et je relance moi-même celles qui ne sont pas terminées.",
     },
     {
       type: "h2",
@@ -185,11 +185,11 @@ stripe trigger payment_intent.succeeded`,
     },
     {
       type: "p",
-      text: "Un agent de codage IA peut écrire un gestionnaire de route en quelques minutes, et le résultat aura l’air correct. Il peut insérer l’identifiant de l’événement, appeler l’API et renvoyer 200. Ce qu’il ne peut pas décider, c’est ce que « exactement une fois » doit signifier pour chaque événement. Un événement de remboursement doit-il rouvrir une commande ? Un paiement échoué doit-il envoyer un e-mail au client ? Ces réponses dépendent de ce que je promets aux personnes qui me paient.",
+      text: "Un agent de codage IA peut écrire un gestionnaire de route en quelques minutes, et le résultat aura l’air correct. Il peut insérer l’identifiant de l’événement, appeler l’API et renvoyer 200. Il ne peut pas savoir ce que « exactement une fois » doit signifier pour chaque événement. Un événement de remboursement doit-il rouvrir une commande ? Un paiement échoué doit-il envoyer un e-mail au client ? Ces réponses dépendent de ce que je promets aux personnes qui me paient.",
     },
     {
       type: "p",
-      text: "C’est pourquoi je garde cette partie comme mon travail. J’écris, pour chaque type d’événement, ce qu’il peut modifier et ce qu’il ne doit jamais modifier. J’écris les tests qui envoient le même événement deux fois et dans le désordre. L’agent peut écrire le gestionnaire. Je décide de ce qu’il a le droit de faire.",
+      text: "J’écris donc, pour chaque type d’événement, ce qu’il peut modifier et ce qu’il ne doit jamais modifier, ainsi que les tests qui envoient le même événement deux fois et dans le désordre.",
     },
   ],
 };

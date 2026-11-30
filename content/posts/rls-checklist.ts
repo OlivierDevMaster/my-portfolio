@@ -202,15 +202,15 @@ using (
     },
     {
       type: "h2",
-      text: "Why this matters more now",
+      text: "Access rules are a product decision",
     },
     {
       type: "p",
-      text: "AI tools now write much of my code. They are fast at the parts that look right in a demo: the screens, the queries and the forms. They can also write a policy like the ones above. What they cannot decide is who should see which row. That is a product decision. It depends on what you promise your users, and the model has no way to know that.",
+      text: "AI tools now write much of my code. They are fast at the parts that look right in a demo: the screens, the queries and the forms. They can also write a policy like the ones above. What they cannot decide is who should see which row. That depends on what you promise your users, and the model has no way to know it.",
     },
     {
       type: "p",
-      text: "So I keep the access rules as my own work. I read each policy, I write down who should be able to do what, and I run the tests above myself before I ship. The agent can type the SQL. I decide what the SQL should allow.",
+      text: "So I keep the access rules as my own work: I write down who should be able to do what, read each policy against that list, and run the tests above myself before I ship.",
     },
   ],
 };

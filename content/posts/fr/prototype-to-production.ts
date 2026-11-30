@@ -22,7 +22,7 @@ export const prototypeToProduction: Post = {
     },
     {
       type: "p",
-      text: "Beaucoup d’applications construites par IA gardent leurs données dans une base de données hébergée, souvent Supabase ou Postgres. Dans une démo, la seule chose qui sépare un utilisateur des données d’un autre est l’écran que l’on voit. Ce n’est pas un verrou. N’importe qui peut ouvrir les outils de développement du navigateur et demander directement à la base de données chaque ligne. La solution est un ensemble de règles d’accès à l’intérieur de la base, appelées row-level security (RLS, ou sécurité au niveau des lignes). C’est une règle qui décide, ligne par ligne, qui peut lire ou modifier chaque enregistrement. Sans elle, un utilisateur connecté peut souvent lire l’adresse e-mail de chaque client.",
+      text: "Beaucoup d’applications construites par IA gardent leurs données dans une base de données hébergée, souvent Supabase ou Postgres. Dans une démo, la seule chose qui sépare un utilisateur des données d’un autre est l’écran que l’on voit, et n’importe qui peut ouvrir les outils de développement du navigateur et demander directement à la base de données chaque ligne. La solution est la row-level security (RLS, ou sécurité au niveau des lignes) : des règles d’accès à l’intérieur de la base qui décident, ligne par ligne, qui peut lire ou modifier chaque enregistrement. Sans elle, un utilisateur connecté peut souvent lire l’adresse e-mail de chaque client.",
     },
     {
       type: "p",
@@ -105,7 +105,7 @@ export const prototypeToProduction: Post = {
     },
     {
       type: "p",
-      text: "Vérifiez que les sauvegardes s’exécutent, et restaurez-en une dans un projet de test au moins une fois. Une sauvegarde que vous n’avez jamais restaurée est un espoir, pas une sauvegarde.",
+      text: "Vérifiez que les sauvegardes s’exécutent, et restaurez-en une dans un projet de test au moins une fois. Tant que vous n’en avez pas restauré une, vous ne savez pas si les sauvegardes fonctionnent.",
     },
     {
       type: "h2",
@@ -153,7 +153,7 @@ export const prototypeToProduction: Post = {
     },
     {
       type: "p",
-      text: "Si vous avez une semaine et un prototype qui fonctionne, voici à peu près l’ordre que j’utilise. Ce n’est pas un audit complet. C’est un premier passage qui évite les pires surprises.",
+      text: "Si vous avez une semaine et un prototype qui fonctionne, voici à peu près l’ordre que j’utilise. C’est un premier passage, pas un audit complet, et il évite les pires surprises.",
     },
     {
       type: "list",
@@ -176,7 +176,7 @@ export const prototypeToProduction: Post = {
     },
     {
       type: "p",
-      text: "Le prototype n’a pas été gaspillé. Il vous a montré ce que le produit doit faire, les écrans dont les gens ont besoin et les mots qu’ils comprennent. C’est votre spécification, et elle mérite d’être gardée. Il reste à faire en sorte que les parties que les utilisateurs ne voient jamais se comportent aussi bien que celles qu’ils voient. Commencez par les règles d’accès, et le reste devient beaucoup plus facile à planifier.",
+      text: "Le prototype vous a montré ce que le produit doit faire, les écrans dont les gens ont besoin et les mots qu’ils comprennent. C’est votre spécification, et elle mérite d’être gardée. Il reste à faire en sorte que les parties que les utilisateurs ne voient jamais se comportent aussi bien que celles qu’ils voient. Commencez par les règles d’accès, et le reste devient beaucoup plus facile à planifier.",
     },
   ],
 };

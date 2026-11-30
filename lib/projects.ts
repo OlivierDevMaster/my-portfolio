@@ -73,23 +73,12 @@ export const currentProjects: Project[] = [
 
 export const pastProjects: Project[] = [
   {
-    year: "2025",
-    name: "DevChronicles",
-    tag: { en: "In development", fr: "En développement" },
-    description: {
-      en: "A technical writing space for product engineering notes, implementation lessons, and practical software decisions.",
-      fr: "Un espace d’écriture technique pour des notes d’ingénierie produit, des leçons de mise en œuvre et des décisions logicielles concrètes.",
-    },
-    stack: ["Next.js", "Postgres"],
-    url: null,
-  },
-  {
     year: "2024",
     name: "Fedhubs",
     tag: { en: "Consumer product", fr: "Produit grand public" },
     description: {
-      en: "A restaurant discovery and booking product that helps people move from search to reservation without friction.",
-      fr: "Un produit de découverte et de réservation de restaurants qui mène de la recherche à la réservation sans friction.",
+      en: "Find a restaurant nearby and book a table in the same app.",
+      fr: "Trouver un restaurant à proximité et réserver une table dans la même application.",
     },
     stack: ["Flutter", "React", "Laravel"],
     url: "https://app.fedhubs.com",
@@ -112,8 +101,8 @@ export const pastProjects: Project[] = [
     name: "Prompt AI",
     tag: { en: "AI tooling", fr: "Outils IA" },
     description: {
-      en: "A prompt discovery product for teams and creators who want reusable ideas for writing, design, and development workflows.",
-      fr: "Un produit de découverte de prompts pour les équipes et les créateurs qui veulent des idées réutilisables pour l’écriture, le design et le développement.",
+      en: "A platform to share and discover prompts for AI content generation.",
+      fr: "Une plateforme pour partager et découvrir des prompts de génération de contenu par IA.",
     },
     stack: ["React", "Node", "MongoDB"],
     url: null,

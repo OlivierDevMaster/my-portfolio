@@ -4,7 +4,7 @@
     "description": "Start a conversation about the product, platform, or workflow you want to build. Open to freelance builds and product engineering roles."
   },
   "eyebrow": "(—) Contact",
-  "title": "Bring me a <em>problem</em> worth solving.",
+  "title": "Tell me what you're <em>building</em>.",
   "intro": "Send a short note about the product, platform, or workflow you want to build or fix. Freelance build or full-time role, a few lines of context are enough to start.",
   "introBooking": "Book a 20-minute call, or send a few lines about the product, platform or workflow you want to build or fix. Freelance build or full-time role, either works.",
   "availability": {
@@ -29,7 +29,7 @@
   },
   "form": {
     "eyebrow": "Start with context",
-    "title": "Tell me what should exist.",
+    "title": "Describe the project.",
     "topicLegend": "I'm reaching out about",
     "topics": {
       "freelance": "Freelance build",

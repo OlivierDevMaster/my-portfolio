@@ -14,7 +14,7 @@ export const prototypeToProduction: Post = {
     },
     {
       type: "p",
-      text: "Usually it is close in looks and far in the parts nobody sees. The gap between “it works on my screen” and “people can pay for it” is about what happens when someone else uses the app, with messy data, on a slow phone, or with a card that gets declined. I work on this gap for founders. Each item below comes with a quick way to check it.",
+      text: "Usually it is close in looks and far in the parts nobody sees. The gap between \"it works on my screen\" and \"people can pay for it\" is about what happens when someone else uses the app, with messy data, on a slow phone, or with a card that gets declined. I work on this gap for founders. Each item below comes with a quick way to check it.",
     },
     {
       type: "h2",
@@ -22,7 +22,7 @@ export const prototypeToProduction: Post = {
     },
     {
       type: "p",
-      text: "Many AI-built apps keep their data in a hosted database, often Supabase or Postgres. In a demo, the only thing separating one user from another user's data is the screen you see. That is not a lock. Anyone can open the browser's developer tools and ask the database directly for every row. The fix is a set of access rules inside the database, called row-level security. It is a rule that decides, row by row, who may read or change each record. Without it, a logged-in user can often read every customer's email address.",
+      text: "Many AI-built apps keep their data in a hosted database, often Supabase or Postgres. In a demo, the only thing separating one user from another user's data is the screen you see, and anyone can open the browser's developer tools and ask the database directly for every row. The fix is row-level security: access rules inside the database that decide, row by row, who may read or change each record. Without it, a logged-in user can often read every customer's email address.",
     },
     {
       type: "p",
@@ -105,7 +105,7 @@ export const prototypeToProduction: Post = {
     },
     {
       type: "p",
-      text: "Check that backups run, then restore one into a scratch project at least once. A backup you have never restored is a hope, not a backup.",
+      text: "Check that backups run, then restore one into a scratch project at least once. Until you have restored one, you do not know the backups work.",
     },
     {
       type: "h2",
@@ -153,7 +153,7 @@ export const prototypeToProduction: Post = {
     },
     {
       type: "p",
-      text: "If you have one week and a working prototype, this is roughly the order I use. It is not a full audit. It is a first pass that prevents the worst surprises.",
+      text: "If you have one week and a working prototype, this is roughly the order I use. This is a first pass, not a full audit, and it prevents the worst surprises.",
     },
     {
       type: "list",
@@ -176,7 +176,7 @@ export const prototypeToProduction: Post = {
     },
     {
       type: "p",
-      text: "The prototype was not wasted. It showed you what the product should do, which screens people need, and which words they understand. That is your spec, and it is worth keeping. The remaining work is making the parts users never see behave as well as the parts they do. Start with the access rules, and the rest becomes much easier to plan.",
+      text: "The prototype showed you what the product should do, which screens people need, and which words they understand. That is your spec, and it is worth keeping. The remaining work is making the parts users never see behave as well as the parts they do. Start with the access rules, and the rest becomes much easier to plan.",
     },
   ],
 };

@@ -14,7 +14,7 @@ export const stripeWebhooks: Post = {
     },
     {
       type: "p",
-      text: "The goal is simple to state. Each event should change my system exactly once, no matter how many times it arrives or in what order. The rest of this post is the checks I put around that goal. The examples use the Next.js App Router, with a route handler at `app/api/stripe/webhook/route.ts`. The code is a sketch, not a finished handler.",
+      text: "Each event should change my system exactly once, no matter how many times it arrives or in what order. The rest of this post is the checks I put around that goal. The examples use the Next.js App Router, with a route handler at `app/api/stripe/webhook/route.ts`. The code is a sketch, not a finished handler.",
     },
     {
       type: "h2",
@@ -91,7 +91,7 @@ if (result.rows.length === 0) {
     },
     {
       type: "p",
-      text: "There is one trap here. If the insert succeeds but the change itself fails, the event is marked as seen and never applied. When the change touches my own database, I put the insert and the change in one transaction, so both happen or neither does. When the change lives outside my database, I store a status column too, and I retry the unfinished ones myself.",
+      text: "If the insert succeeds but the change itself fails, the event is marked as seen and never applied. When the change touches my own database, I put the insert and the change in one transaction, so both happen or neither does. When the change lives outside my database, I store a status column too, and I retry the unfinished ones myself.",
     },
     {
       type: "h2",
@@ -185,11 +185,11 @@ stripe trigger payment_intent.succeeded`,
     },
     {
       type: "p",
-      text: "An AI coding agent can write a route handler in a few minutes, and the handler will look correct. It can insert the event ID, call the API, and return 200. What it cannot decide is what \"exactly once\" should mean for each event. Should a refund event reopen an order? Should a failed payment email the customer? Those answers depend on what I promise the people who pay me.",
+      text: "An AI coding agent can write a route handler in a few minutes, and the handler will look correct. It can insert the event ID, call the API, and return 200. It cannot know what \"exactly once\" should mean for each event. Should a refund event reopen an order? Should a failed payment email the customer? Those answers depend on what I promise the people who pay me.",
     },
     {
       type: "p",
-      text: "So I keep that part as my own work. I write down, for each event type, what it may change and what it must never change. I write the tests that send the same event twice and out of order. The agent can type the handler. I decide what the handler is allowed to do.",
+      text: "So for each event type, I write down what it may change and what it must never change, and I write the tests that send the same event twice and out of order.",
     },
   ],
 };

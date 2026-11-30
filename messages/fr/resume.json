@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "CV — Olivier Rasolomanana",
-    "description": "Expérience, jugement et étendue technique qu’Olivier Rasolomanana apporte aux équipes qui transforment des idées de produit en logiciels utilisables."
+    "description": "Le CV d’Olivier Rasolomanana : cinq ans de développement web et mobile, de stagiaire front-end chez Fedhubs à quatre produits construits pour des fondateurs."
   },
   "eyebrow": "(—) CV",
-  "title": "Une expérience façonnée par <em>la livraison.</em>",
-  "intro": "Un aperçu concis du travail, du jugement et de l’étendue technique que j’apporte aux équipes qui transforment des idées de produit en logiciels utilisables.",
+  "title": "Ce que j’ai <em>construit</em>, et où.",
+  "intro": "Cinq ans de développement web et mobile, de stagiaire front-end chez Fedhubs à quatre produits construits pour des fondateurs.",
   "downloadCv": "Télécharger le CV (PDF)",
   "getInTouch": "Me contacter",
   "experience": {
     "eyebrow": "(01) Expérience",
-    "title": "Un travail mesuré en <em>produits livrés.</em>",
+    "title": "<em>Expérience.</em>",
     "items": [
       {
         "period": "2025 — Aujourd’hui",
@@ -53,7 +53,7 @@
   },
   "foundation": {
     "eyebrow": "(02) Fondations",
-    "title": "Un apprentissage qui reste <em>concret.</em>",
+    "title": "Formation et <em>pratique.</em>",
     "educationLabel": "Formation",
     "practiceLabel": "Pratique",
     "education": [
@@ -62,9 +62,10 @@
       "Baccalauréat — Lycée Moderne Ampefiloha, 2020."
     ],
     "practice": [
-      "Développement web full-stack",
-      "Développement d’applications mobiles",
-      "Pratique de l’ingénierie produit"
+      "Revue des règles RLS",
+      "Webhooks Stripe",
+      "Accessibilité WCAG AA",
+      "Migrations expand-and-contract"
     ]
   }
 }

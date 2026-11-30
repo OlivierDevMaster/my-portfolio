@@ -1,35 +1,35 @@
 {
   "metadata": {
     "title": "About — Olivier Rasolomanana",
-    "description": "Olivier Rasolomanana is a product engineer who turns early ideas into clear, usable web and mobile software."
+    "description": "Olivier Rasolomanana is a product engineer who builds web and mobile products for founders, from first scope to launch."
   },
   "eyebrow": "(—) About · Product Engineer",
-  "title": "The bridge between product <em>intent</em> and working software.",
-  "intro": "I'm Olivier — a product-minded engineer who turns early ideas into clear, useful web and mobile products. I care about judgment, execution, and software that stays easy to improve.",
+  "title": "I decide what to build, then I <em>build</em> it.",
+  "intro": "I'm Olivier, a product engineer. I take early ideas to live web and mobile products, and I keep the code simple enough to change after launch.",
   "principles": {
     "eyebrow": "(01) How I work",
-    "title": "A few <em>principles</em> behind the work.",
+    "title": "Three <em>habits</em> I keep on every project.",
     "items": [
       {
         "n": "01",
-        "title": "Ideas into decisions",
-        "body": "I turn unclear ideas into product decisions people can actually use and build on."
+        "title": "The ticket comes first",
+        "body": "Before any code, I write a one-page ticket: what the user can do, what is out of scope, and how we will know it is done."
       },
       {
         "n": "02",
-        "title": "Simple enough to evolve",
-        "body": "I keep systems simple enough to keep changing after launch, not just to ship once."
+        "title": "Easy to change after launch",
+        "body": "Database changes live as migration files in git, and the rules live in the database instead of in each app, so a change lands in one place."
       },
       {
         "n": "03",
-        "title": "Steady, with intent",
-        "body": "I move steadily without losing the reason behind the work or the people it serves."
+        "title": "Something to click every week",
+        "body": "Every Friday you get a working build to click through, so you follow progress in the product itself."
       }
     ]
   },
   "skills": {
     "eyebrow": "(02) Toolkit",
-    "title": "Tools chosen for <em>delivery</em>, not decoration.",
+    "title": "What I <em>work</em> with.",
     "groups": [
       {
         "title": "Languages",
@@ -74,7 +74,7 @@
   },
   "timeline": {
     "eyebrow": "(03) Timeline",
-    "title": "A product engineering <em>journey</em>, not a list of roles.",
+    "title": "How I got <em>here</em>.",
     "items": [
       {
         "year": "2026",

@@ -1,35 +1,35 @@
 {
   "metadata": {
     "title": "À propos — Olivier Rasolomanana",
-    "description": "Olivier Rasolomanana est un ingénieur produit qui transforme les idées naissantes en logiciels web et mobiles clairs et utilisables."
+    "description": "Olivier Rasolomanana est un ingénieur produit qui crée des produits web et mobiles pour les fondateurs, du cadrage au lancement."
   },
   "eyebrow": "(—) À propos · Ingénieur produit",
-  "title": "Le pont entre l’<em>intention</em> produit et les logiciels qui fonctionnent.",
-  "intro": "Je suis Olivier — un ingénieur orienté produit qui transforme des idées naissantes en produits web et mobiles clairs et utiles. Je tiens au discernement, à l’exécution et à des logiciels faciles à améliorer.",
+  "title": "Je décide quoi construire, puis je le <em>construis</em>.",
+  "intro": "Je suis Olivier, ingénieur produit. J’amène des idées naissantes jusqu’à des produits web et mobiles en ligne, et je garde le code assez simple pour le faire évoluer après le lancement.",
   "principles": {
     "eyebrow": "(01) Ma manière de travailler",
-    "title": "Quelques <em>principes</em> derrière le travail.",
+    "title": "Trois <em>habitudes</em> sur chaque projet.",
     "items": [
       {
         "n": "01",
-        "title": "Des idées aux décisions",
-        "body": "Je transforme des idées floues en décisions de produit que les gens peuvent réellement utiliser et sur lesquelles ils peuvent s’appuyer."
+        "title": "Le ticket d’abord",
+        "body": "Avant tout code, j’écris un ticket d’une page : ce que l’utilisateur peut faire, ce qui est hors périmètre, et comment on saura que c’est terminé."
       },
       {
         "n": "02",
-        "title": "Assez simples pour évoluer",
-        "body": "Je garde les systèmes suffisamment simples pour continuer à les faire évoluer après le lancement, et pas seulement pour les livrer une seule fois."
+        "title": "Facile à modifier après le lancement",
+        "body": "Les changements de base de données sont des fichiers de migration dans git, et les règles vivent dans la base plutôt que dans chaque application : une modification se fait à un seul endroit."
       },
       {
         "n": "03",
-        "title": "Régulier, avec intention",
-        "body": "J’avance de façon constante sans perdre de vue la raison d’être du travail ni les personnes qu’il sert."
+        "title": "Une version à tester chaque semaine",
+        "body": "Chaque vendredi, vous recevez une version fonctionnelle à parcourir : vous suivez l’avancement dans le produit lui-même."
       }
     ]
   },
   "skills": {
     "eyebrow": "(02) Boîte à outils",
-    "title": "Des outils choisis pour la <em>livraison</em>, et non pour le décor.",
+    "title": "Mes <em>outils</em>.",
     "groups": [
       {
         "title": "Langages",
@@ -74,7 +74,7 @@
   },
   "timeline": {
     "eyebrow": "(03) Chronologie",
-    "title": "Un <em>parcours</em> d’ingénierie produit, pas une liste de postes.",
+    "title": "Mon <em>parcours</em>.",
     "items": [
       {
         "year": "2026",

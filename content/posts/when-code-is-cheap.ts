@@ -14,7 +14,7 @@ export const whenCodeIsCheap: Post = {
     },
     {
       type: "p",
-      text: "That doesn't mean the job got smaller. It moved. When code is cheap, the expensive part is deciding what the code should do, and checking that it does it. This post is the concrete version of that idea: what I hand to an agent, what I keep, and the small setup that makes the split work.",
+      text: "The job is still there, it just moved. When code is cheap, the expensive part is deciding what the code should do, and checking that it does it. Here is what I hand to an agent, what I keep, and the small setup that makes the split work.",
     },
     {
       type: "h2",
@@ -83,7 +83,7 @@ Done when:
     },
     {
       type: "p",
-      text: "This takes ten minutes, and it changes the agent's output more than any clever prompt. It also gives me something to review against. Without it, I end up judging the code by whether it looks reasonable, which is exactly the trap.",
+      text: "This takes ten minutes, and it changes the agent's output more than any clever prompt. It also gives me something to review against. Without it, I end up judging the code by whether it looks reasonable, and plausible-looking code is what agents are best at.",
     },
     {
       type: "h2",
@@ -107,7 +107,7 @@ Done when:
     },
     {
       type: "p",
-      text: "I read every diff that touches access, money or deletion. I skim the rest. That split is the whole point. Reviewing everything equally means reviewing the risky parts less carefully.",
+      text: "I read every diff that touches access, money or deletion. I skim the rest. Reviewing everything equally means reviewing the risky parts less carefully.",
     },
     {
       type: "h2",
@@ -115,7 +115,7 @@ Done when:
     },
     {
       type: "p",
-      text: "The title I use is product engineer, and cheap code is the reason it fits better than ever. Typing used to fill most of my day. Now most of it goes to deciding what the product should promise, writing that down clearly enough to check, and checking it. The agent is fast. My job is to make sure it is fast in the right direction.",
+      text: "The title I use is product engineer, and cheap code is why it fits. Typing used to fill most of my day. Now most of it goes to deciding what the product should promise, writing that down clearly enough to check, and checking it.",
     },
   ],
 };

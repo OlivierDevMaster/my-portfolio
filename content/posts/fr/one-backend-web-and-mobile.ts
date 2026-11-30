@@ -161,11 +161,11 @@ AppState.addEventListener("change", (state) => {
     },
     {
       type: "h2",
-      text: "Les anciennes versions de l’application sont la vraie contrainte",
+      text: "Les anciennes versions encore installées",
     },
     {
       type: "p",
-      text: "C’est la partie d’un backend partagé à laquelle je pense le plus. Une application web change au moment où je la déploie. Une application mobile ne change que lorsque l’utilisateur installe la nouvelle version depuis l’App Store ou Google Play, et beaucoup de personnes attendent des semaines, ou ne mettent jamais leur application à jour. Ma base de données sert donc pendant longtemps deux versions de l’application à la fois : la nouvelle et celle du mois dernier. Une migration qui casse l’ancienne version casse ces utilisateurs, et je ne peux pas faire le retour arrière à leur place.",
+      text: "Une application web change au moment où je la déploie. Une application mobile ne change que lorsque l’utilisateur installe la nouvelle version depuis l’App Store ou Google Play, et beaucoup de personnes attendent des semaines, ou ne mettent jamais leur application à jour. Ma base de données sert donc pendant longtemps deux versions de l’application à la fois : la nouvelle et celle du mois dernier. Une migration qui casse l’ancienne version casse ces utilisateurs, et je ne peux pas faire le retour arrière à leur place.",
     },
     {
       type: "p",
@@ -210,7 +210,7 @@ alter table public.orders drop column status;`,
     },
     {
       type: "p",
-      text: "La règle qui relie tout cela est courte. La base de données est le seul endroit auquel les deux applications font confiance. Mettez-y les règles, modifiez-la avec soin, et gardez les deux clients légers.",
+      text: "La base de données est le seul endroit auquel les deux applications font confiance : mettez-y les règles, modifiez-la avec soin, et gardez les deux clients légers.",
     },
   ],
 };

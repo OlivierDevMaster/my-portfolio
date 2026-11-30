@@ -202,15 +202,15 @@ using (
     },
     {
       type: "h2",
-      text: "Pourquoi c’est plus important maintenant",
+      text: "Les règles d’accès sont une décision produit",
     },
     {
       type: "p",
-      text: "Les agents de code IA écrivent aujourd’hui une grande partie de mon code. Ils sont rapides sur ce qui paraît juste dans une démo : les écrans, les requêtes et les formulaires. Ils peuvent aussi écrire une politique comme celles présentées plus haut. Ce qu’ils ne peuvent pas décider, c’est qui doit voir quelle ligne. C’est une décision de produit. Elle dépend de ce que vous promettez à vos utilisateurs, et le modèle n’a aucun moyen de le savoir.",
+      text: "Les agents de code IA écrivent aujourd’hui une grande partie de mon code. Ils sont rapides sur ce qui paraît juste dans une démo : les écrans, les requêtes et les formulaires. Ils peuvent aussi écrire une politique comme celles présentées plus haut. Ce qu’ils ne peuvent pas décider, c’est qui doit voir quelle ligne. Cela dépend de ce que vous promettez à vos utilisateurs, et le modèle n’a aucun moyen de le savoir.",
     },
     {
       type: "p",
-      text: "Je garde donc les règles d’accès comme mon propre travail. Je lis chaque politique, je note qui devrait pouvoir faire quoi, et j’exécute moi-même les tests ci-dessus avant de mettre en ligne. L’agent peut écrire le SQL. C’est moi qui décide ce que le SQL doit autoriser.",
+      text: "Je garde donc les règles d’accès comme mon propre travail : je note qui devrait pouvoir faire quoi, je relis chaque politique à partir de cette liste, et j’exécute moi-même les tests ci-dessus avant de mettre en ligne.",
     },
   ],
 };

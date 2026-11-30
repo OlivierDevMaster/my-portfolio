@@ -14,7 +14,7 @@ export const whenCodeIsCheap: Post = {
     },
     {
       type: "p",
-      text: "Cela ne veut pas dire que le travail a rétréci. Il a changé de place. Quand le code coûte peu, la partie coûteuse consiste à décider ce que le code doit faire, puis à vérifier qu’il le fait. Cet article la met en pratique : ce que je confie à un agent, ce que je garde, et la petite méthode qui rend ce partage efficace.",
+      text: "Le travail est toujours là, il a seulement changé de place. Quand le code coûte peu, la partie coûteuse consiste à décider ce que le code doit faire, puis à vérifier qu’il le fait. Voici ce que je confie à un agent, ce que je garde, et la petite méthode qui rend ce partage efficace.",
     },
     {
       type: "h2",
@@ -83,7 +83,7 @@ Terminé lorsque :
     },
     {
       type: "p",
-      text: "Cela prend dix minutes, et cela change le résultat de l’agent plus que n’importe quelle formule astucieuse. Cela me donne aussi quelque chose à vérifier. Sans lui, je finis par juger le code sur son air raisonnable, et c’est exactement le piège.",
+      text: "Cela prend dix minutes, et cela change le résultat de l’agent plus que n’importe quelle formule astucieuse. Cela me donne aussi quelque chose à vérifier. Sans lui, je finis par juger le code sur son air raisonnable, et un code d’apparence plausible, c’est justement ce que les agents produisent le mieux.",
     },
     {
       type: "h2",
@@ -107,7 +107,7 @@ Terminé lorsque :
     },
     {
       type: "p",
-      text: "Je lis chaque diff qui touche aux accès, à l’argent ou à la suppression. Je survole le reste. C’est tout l’intérêt de cette répartition : tout relire avec la même attention, c’est relire moins bien les parties à risque.",
+      text: "Je lis chaque diff qui touche aux accès, à l’argent ou à la suppression. Je survole le reste. Tout relire avec la même attention, c’est relire moins bien les parties à risque.",
     },
     {
       type: "h2",
@@ -115,7 +115,7 @@ Terminé lorsque :
     },
     {
       type: "p",
-      text: "Je me présente comme ingénieur produit, et c’est parce que le code coûte peu que ce titre n’a jamais été aussi juste. Autrefois, l’écriture du code prenait l’essentiel de ma journée. Aujourd’hui, l’essentiel de mon temps passe à décider ce que le produit doit promettre, à l’écrire assez clairement pour le vérifier, puis à le vérifier. L’agent est rapide. Mon travail consiste à m’assurer qu’il avance dans la bonne direction.",
+      text: "Je me présente comme ingénieur produit, et c’est parce que le code coûte peu que ce titre me correspond. Autrefois, l’écriture du code prenait l’essentiel de ma journée. Aujourd’hui, l’essentiel de mon temps passe à décider ce que le produit doit promettre, à l’écrire assez clairement pour le vérifier, puis à le vérifier.",
     },
   ],
 };
