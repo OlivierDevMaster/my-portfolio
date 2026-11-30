@@ -13,7 +13,17 @@ export type Testimonial = {
  * Real client quotes only, published with the client's permission. The home
  * page shows the testimonials section once this has at least one entry.
  */
-export const testimonials: Testimonial[] = [];
+export const testimonials: Testimonial[] = [
+  {
+    quote: {
+      en: "Olivier built Kididraw from the live classes to the payments, and he understood what parents and kids need. Every week I had something new to try. I'd work with him again.",
+      fr: "Olivier a construit Kididraw, des cours en direct jusqu’aux paiements, et il a compris ce dont les parents et les enfants ont besoin. Chaque semaine, j’avais quelque chose de nouveau à essayer. Je retravaillerais avec lui.",
+    },
+    name: "Valerie",
+    role: { en: "Founder", fr: "À l’origine du projet" },
+    project: "Kididraw",
+  },
+];
 
 /**
  * Invented quotes to preview the section's design while `testimonials` is

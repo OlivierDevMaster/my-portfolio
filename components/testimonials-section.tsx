@@ -1,6 +1,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import type { Locale } from "@/i18n/routing";
 import type { Testimonial } from "@/lib/testimonials";
+import { cn } from "@/lib/utils";
 
 type TestimonialsSectionProps = {
   testimonials: Testimonial[];
@@ -42,7 +43,10 @@ export default function TestimonialsSection({
 
       <div
         data-reveal
-        className="grid gap-px overflow-hidden rounded-2xl border border-gray-200 bg-gray-200 md:grid-cols-2"
+        className={cn(
+          "grid gap-px overflow-hidden rounded-2xl border border-gray-200 bg-gray-200",
+          testimonials.length > 1 && "md:grid-cols-2",
+        )}
       >
         {testimonials.map((item) => (
           <figure
