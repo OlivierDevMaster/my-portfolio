@@ -16,6 +16,15 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     quote: {
+      en: "Before touching any code, Olivier asked about our users' needs and about security. Those questions caught problems we hadn't thought of. We always knew what was done and what came next.",
+      fr: "Avant de toucher au code, Olivier nous a interrogés sur les besoins de nos utilisateurs et sur la sécurité. Ces questions ont révélé des problèmes auxquels nous n’avions pas pensé. Nous savions toujours ce qui était fait et ce qui venait ensuite.",
+    },
+    name: "Khoi",
+    role: { en: "Co-founder", fr: "Équipe fondatrice" },
+    project: "Gando",
+  },
+  {
+    quote: {
       en: "Olivier built Kididraw from the live classes to the payments, and he understood what parents and kids need. Every week I had something new to try. I'd work with him again.",
       fr: "Olivier a construit Kididraw, des cours en direct jusqu’aux paiements, et il a compris ce dont les parents et les enfants ont besoin. Chaque semaine, j’avais quelque chose de nouveau à essayer. Je retravaillerais avec lui.",
     },
