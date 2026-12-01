@@ -48,7 +48,7 @@ export default function ContactCta({
           </p>
           {/* Pages pass titles with the site's violet-600 <em>; on black it
               needs the lighter violet-300, hence the [&_em] override. */}
-          <h2 className="font-inter-tight text-4xl font-light leading-[1.05] tracking-tight text-balance md:text-7xl [&_em]:text-violet-300">
+          <h2 className="font-inter-tight text-4xl font-light leading-[1.05] tracking-tight text-balance md:text-6xl [&_em]:text-violet-300">
             {title ??
               t.rich("title", {
                 em: (chunks) => (

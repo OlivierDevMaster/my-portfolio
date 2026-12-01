@@ -4,6 +4,7 @@ import Hero from "@/components/hero";
 import ContactCta from "@/components/contact-cta";
 import PricingSection from "@/components/pricing-section";
 import ProjectRow from "@/components/project-row";
+import SectionHeading from "@/components/section-heading";
 import PostRow from "@/components/post-row";
 import TestimonialsSection from "@/components/testimonials-section";
 import { Link } from "@/i18n/navigation";
@@ -115,21 +116,11 @@ export default async function Home({ params: { locale } }: PageProps) {
           id="about"
           className="container mx-auto border-b border-gray-200 py-16 md:py-40"
         >
-          <div data-reveal className="mb-10 grid gap-6 md:mb-20 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-4">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-                {t("expertise.label")}
-              </p>
-            </div>
-            <div className="lg:col-span-8">
-              <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-7xl">
-                {t.rich("expertise.title", { em })}
-              </h2>
-              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-gray-500">
-                {t("expertise.intro")}
-              </p>
-            </div>
-          </div>
+          <SectionHeading
+            label={t("expertise.label")}
+            title={t.rich("expertise.title", { em })}
+            intro={t("expertise.intro")}
+          />
 
           <div data-reveal className="grid gap-px bg-gray-200 md:grid-cols-3">
             {services.map((service) => (
@@ -159,18 +150,10 @@ export default async function Home({ params: { locale } }: PageProps) {
           id="projects"
           className="container mx-auto border-b border-gray-200 py-16 md:py-40"
         >
-          <div data-reveal className="mb-10 grid gap-6 md:mb-16 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-4">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-                {t("work.label")}
-              </p>
-            </div>
-            <div className="lg:col-span-8">
-              <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-7xl">
-                {t.rich("work.title", { em })}
-              </h2>
-            </div>
-          </div>
+          <SectionHeading
+            label={t("work.label")}
+            title={t.rich("work.title", { em })}
+          />
 
           <ul className="divide-y divide-gray-200 border-y border-gray-200">
             {currentProjects.map((project, index) => (
@@ -201,18 +184,10 @@ export default async function Home({ params: { locale } }: PageProps) {
 
         {/* NUMBERS */}
         <section className="container mx-auto border-b border-gray-200 py-16 md:py-40">
-          <div data-reveal className="mb-10 grid gap-6 md:mb-20 lg:grid-cols-12 lg:gap-10">
-            <div className="lg:col-span-4">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-                {t("numbers.label")}
-              </p>
-            </div>
-            <div className="lg:col-span-8">
-              <h2 className="font-inter-tight text-3xl font-light leading-tight tracking-tight text-balance md:text-7xl">
-                {t.rich("numbers.title", { em })}
-              </h2>
-            </div>
-          </div>
+          <SectionHeading
+            label={t("numbers.label")}
+            title={t.rich("numbers.title", { em })}
+          />
 
           <div data-reveal className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-gray-200 bg-gray-200 md:grid-cols-4">
             {stats.map((stat) => (
@@ -244,18 +219,10 @@ export default async function Home({ params: { locale } }: PageProps) {
             id="articles"
             className="container mx-auto py-16 md:py-40"
           >
-            <div data-reveal className="mb-10 grid gap-6 md:mb-16 lg:grid-cols-12 lg:gap-12">
-              <div className="lg:col-span-4">
-                <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-                  {t("writing.label")}
-                </p>
-              </div>
-              <div className="lg:col-span-8">
-                <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-7xl">
-                  {t.rich("writing.title", { em })}
-                </h2>
-              </div>
-            </div>
+            <SectionHeading
+              label={t("writing.label")}
+              title={t.rich("writing.title", { em })}
+            />
 
             <ul className="divide-y divide-gray-200 border-y border-gray-200">
               {posts.slice(0, 3).map((post) => (

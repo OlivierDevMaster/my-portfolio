@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import SectionHeading from "@/components/section-heading";
 
 type Step = { n: string; title: string; body: string };
 
@@ -18,25 +19,15 @@ export default function PricingSection({ label }: PricingSectionProps) {
       id="pricing"
       className="container mx-auto border-t border-gray-200 py-16 md:py-40"
     >
-      <div data-reveal className="mb-10 grid gap-6 md:mb-20 lg:grid-cols-12 lg:gap-12">
-        <div className="lg:col-span-4">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-            {label}
-          </p>
-        </div>
-        <div className="lg:col-span-8">
-          <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-7xl">
-            {t.rich("title", {
-              em: (chunks) => (
-                <em className="italic text-violet-600">{chunks}</em>
-              ),
-            })}
-          </h2>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-gray-500">
-            {t("body")}
-          </p>
-        </div>
-      </div>
+      <SectionHeading
+        label={label}
+        title={t.rich("title", {
+          em: (chunks) => (
+            <em className="italic text-violet-600">{chunks}</em>
+          ),
+        })}
+        intro={t("body")}
+      />
 
       <ol data-reveal className="grid border-y border-gray-200 md:grid-cols-3 md:gap-px md:bg-gray-200">
         {steps.map((step) => (

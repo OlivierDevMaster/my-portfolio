@@ -4,6 +4,7 @@ import type { Locale } from "@/i18n/routing";
 import { currentProjects, pastProjects } from "@/lib/projects";
 import type { Testimonial } from "@/lib/testimonials";
 import { cn } from "@/lib/utils";
+import SectionHeading from "@/components/section-heading";
 
 type TestimonialsSectionProps = {
   testimonials: Testimonial[];
@@ -35,22 +36,14 @@ export default function TestimonialsSection({
           real quotes to lib/testimonials.ts.
         </p>
       )}
-      <div data-reveal className="mb-10 grid gap-6 md:mb-16 lg:grid-cols-12 lg:gap-12">
-        <div className="lg:col-span-4">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-            {t("label")}
-          </p>
-        </div>
-        <div className="lg:col-span-8">
-          <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-7xl">
-            {t.rich("title", {
-              em: (chunks) => (
-                <em className="italic text-violet-600">{chunks}</em>
-              ),
-            })}
-          </h2>
-        </div>
-      </div>
+      <SectionHeading
+        label={t("label")}
+        title={t.rich("title", {
+          em: (chunks) => (
+            <em className="italic text-violet-600">{chunks}</em>
+          ),
+        })}
+      />
 
       <div
         data-reveal

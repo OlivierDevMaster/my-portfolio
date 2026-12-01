@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import ContactCta from "@/components/contact-cta";
 import type { Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/seo";
+import SectionHeading from "@/components/section-heading";
 
 type PageProps = { params: { locale: Locale } };
 
@@ -56,18 +57,10 @@ export default async function AboutPage({ params: { locale } }: PageProps) {
 
         {/* PRINCIPLES */}
         <section className="container mx-auto border-b border-gray-200 py-16 md:py-40">
-          <div data-reveal className="mb-10 grid gap-6 md:mb-20 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-4">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-                {t("principles.eyebrow")}
-              </p>
-            </div>
-            <div className="lg:col-span-8">
-              <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-6xl">
-                {t.rich("principles.title", { em })}
-              </h2>
-            </div>
-          </div>
+          <SectionHeading
+            label={t("principles.eyebrow")}
+            title={t.rich("principles.title", { em })}
+          />
 
           <div data-reveal className="grid gap-px bg-gray-200 md:grid-cols-3">
             {principles.map((principle) => (
@@ -94,18 +87,10 @@ export default async function AboutPage({ params: { locale } }: PageProps) {
 
         {/* SKILLS */}
         <section className="container mx-auto border-b border-gray-200 py-16 md:py-40">
-          <div data-reveal className="mb-10 grid gap-6 md:mb-16 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-4">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-                {t("skills.eyebrow")}
-              </p>
-            </div>
-            <div className="lg:col-span-8">
-              <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-6xl">
-                {t.rich("skills.title", { em })}
-              </h2>
-            </div>
-          </div>
+          <SectionHeading
+            label={t("skills.eyebrow")}
+            title={t.rich("skills.title", { em })}
+          />
 
           <div data-reveal className="grid gap-px bg-gray-200 md:grid-cols-2">
             {skillGroups.map((group) => (
@@ -130,18 +115,10 @@ export default async function AboutPage({ params: { locale } }: PageProps) {
 
         {/* TIMELINE */}
         <section className="container mx-auto py-16 md:py-40">
-          <div data-reveal className="mb-10 grid gap-6 md:mb-16 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-4">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-                {t("timeline.eyebrow")}
-              </p>
-            </div>
-            <div className="lg:col-span-8">
-              <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-6xl">
-                {t.rich("timeline.title", { em })}
-              </h2>
-            </div>
-          </div>
+          <SectionHeading
+            label={t("timeline.eyebrow")}
+            title={t.rich("timeline.title", { em })}
+          />
 
           <ul className="divide-y divide-gray-200 border-y border-gray-200">
             {milestones.map((milestone) => (

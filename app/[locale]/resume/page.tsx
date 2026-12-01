@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/seo";
 import { CV_PATH } from "@/lib/site";
+import SectionHeading from "@/components/section-heading";
 
 type PageProps = { params: { locale: Locale } };
 
@@ -79,18 +80,10 @@ export default async function ResumePage({ params: { locale } }: PageProps) {
 
         {/* EXPERIENCE */}
         <section className="container mx-auto border-b border-gray-200 py-16 md:py-40">
-          <div data-reveal className="mb-10 grid gap-6 md:mb-16 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-4">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-                {t("experience.eyebrow")}
-              </p>
-            </div>
-            <div className="lg:col-span-8">
-              <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-6xl">
-                {t.rich("experience.title", { em })}
-              </h2>
-            </div>
-          </div>
+          <SectionHeading
+            label={t("experience.eyebrow")}
+            title={t.rich("experience.title", { em })}
+          />
 
           <ul className="divide-y divide-gray-200 border-t border-gray-200">
             {experiences.map((experience) => (
@@ -125,18 +118,10 @@ export default async function ResumePage({ params: { locale } }: PageProps) {
 
         {/* EDUCATION + PRACTICE */}
         <section className="container mx-auto py-16 md:py-40">
-          <div data-reveal className="mb-10 grid gap-6 md:mb-16 lg:grid-cols-12 lg:gap-12">
-            <div className="lg:col-span-4">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-violet-600">
-                {t("foundation.eyebrow")}
-              </p>
-            </div>
-            <div className="lg:col-span-8">
-              <h2 className="font-inter-tight text-4xl font-light leading-none tracking-tight text-balance md:text-6xl">
-                {t.rich("foundation.title", { em })}
-              </h2>
-            </div>
-          </div>
+          <SectionHeading
+            label={t("foundation.eyebrow")}
+            title={t.rich("foundation.title", { em })}
+          />
 
           <div data-reveal className="grid gap-px bg-gray-200 md:grid-cols-2">
             <div className="bg-white p-8 md:p-10">
